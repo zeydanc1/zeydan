@@ -1,68 +1,6 @@
 /* ==========================================================
- * ZEYDAN — TERMINAL & MARQUEE COMPONENTS CSS
+ * ZEYDAN — INTERACTIVE TERMINAL COMPONENT CSS
  * ========================================================== */
-
-/* ==================== INFINITE MARQUEE ==================== */
-.marquee-container {
-    width: 100vw;
-    max-width: 100%;
-    overflow: hidden;
-    background: var(--surface-raised, #f0f2f5);
-    border-top: 1px solid var(--border, #e5e7eb);
-    border-bottom: 1px solid var(--border, #e5e7eb);
-    padding: 1.25rem 0;
-    position: relative;
-    /* Optional: shadow box mask for smooth edges */
-    -webkit-mask-image: linear-gradient(90deg, transparent, #fff 10%, #fff 90%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #fff 10%, #fff 90%, transparent);
-}
-
-.marquee-content {
-    display: flex;
-    white-space: nowrap;
-    width: fit-content;
-    animation: marquee-scroll 25s linear infinite;
-    gap: 3rem;
-    padding-left: 3rem; 
-}
-
-/* Pause animation on hover for better UX */
-.marquee-container:hover .marquee-content {
-    animation-play-state: paused;
-}
-
-.marquee-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    color: var(--text-muted, #6b7280);
-    text-transform: uppercase;
-    transition: color 0.3s ease;
-}
-
-.marquee-item:hover {
-    color: var(--text-bright, #111827);
-}
-
-.marquee-separator {
-    color: var(--text-light, #9ca3af);
-    font-size: 1.2rem;
-    user-select: none;
-}
-
-@keyframes marquee-scroll {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        /* This translates by 50% of the entire content width.
-           Because we duplicate the list inside, it will act infinite. */
-        transform: translateX(-50%);
-    }
-}
 
 /* ==================== INTERACTIVE TERMINAL — PREMIUM v2.0 ==================== */
 
