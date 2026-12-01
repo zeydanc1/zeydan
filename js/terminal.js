@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "about": [
             "Hello, I'm <span class='term-accent'>Zeydan Çalışkan</span>. (Based in Nicosia, TRNC)",
             "Pursuing my undergraduate in Software Engineering at CIU.",
-            "I develop practical projects in cyber security, network analysis, and penetration testing;",
+            "I develop practical projects in network analysis and penetration testing;",
             "While simultaneously researching emotional intelligence and cultural psychology."
         ],
         "skills": [
@@ -152,7 +152,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "about": [
             "Merhaba, Ben <span class='term-accent'>Zeydan Çalışkan</span>. (Lefkoşa, KKTC)",
             "UKÜ Yazılım Mühendisliği bölümünde lisans öğrenimine devam ediyorum.",
-            "Siber güvenlik, ağ analizi ve sızma testleri alanlarında pratik projeler yürütürken;",
+            "Ağ analizi ve sızma testleri alanlarında pratik projeler yürütürken;",
             "Eş zamanlı olarak duygusal zeka ve kültürel psikoloji üzerine akademik araştırmalar yapıyorum."
         ],
         "skills": [
@@ -342,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ███╔╝  ██╔══╝    ╚██╔╝  ██║  ██║██╔══██║██║╚██╗██║
  ███████╗███████╗   ██║   ██████╔╝██║  ██║██║ ╚████║
  ╚══════╝╚══════╝   ╚═╝   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝
-  <span class='term-accent'>Software Engineer | Cyber Security | EQ</span></pre>`);
+  <span class='term-accent'>Software Engineer | HCI | EQ</span></pre>`);
             return;
         }
 
